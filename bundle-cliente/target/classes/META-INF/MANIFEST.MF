@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bnd-LastModified: 1782495905284
+Bundle-Activator: com.lab.osgi.cliente.ClienteActivator
+Bundle-Description: Consumidor dinamico de SaludoService. Demuestra ba
+ jo acoplamiento OSGi.
+Bundle-ManifestVersion: 2
+Bundle-Name: Lab OSGi - Cliente Bundle
+Bundle-SymbolicName: com.lab.osgi.cliente
+Bundle-Version: 1.0.0
+Created-By: 17.0.19 (Eclipse Adoptium)
+Import-Package: com.lab.osgi.api;version="[1.0,2)",org.osgi.framework;
+ version="[1.8,2)"
+Private-Package: com.lab.osgi.cliente
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=11))"
+Tool: Bnd-6.4.0.202211291949
+

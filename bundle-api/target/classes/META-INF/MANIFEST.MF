@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Bnd-LastModified: 1782495899107
+Bundle-Description: Contrato de interfaces compartidas entre bundles
+Bundle-ManifestVersion: 2
+Bundle-Name: Lab OSGi - API Bundle
+Bundle-SymbolicName: com.lab.osgi.api
+Bundle-Version: 1.0.0
+Created-By: 17.0.19 (Eclipse Adoptium)
+Export-Package: com.lab.osgi.api;version="1.0.0"
+Import-Package: org.osgi.framework;version="[1.8,2)"
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=11))"
+Tool: Bnd-6.4.0.202211291949
+

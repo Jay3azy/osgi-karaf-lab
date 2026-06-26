@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bnd-LastModified: 1782495905012
+Bundle-Activator: com.lab.osgi.saludos.SaludoActivator
+Bundle-Description: Implementacion del servicio de saludos. Registra S
+ aludoService en el Service Registry.
+Bundle-ManifestVersion: 2
+Bundle-Name: Lab OSGi - Saludos Bundle
+Bundle-SymbolicName: com.lab.osgi.saludos
+Bundle-Version: 1.0.0
+Created-By: 17.0.19 (Eclipse Adoptium)
+Import-Package: com.lab.osgi.api;version="[1.0,2)",org.osgi.framework;
+ version="[1.8,2)"
+Private-Package: com.lab.osgi.saludos
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=11))"
+Tool: Bnd-6.4.0.202211291949
+

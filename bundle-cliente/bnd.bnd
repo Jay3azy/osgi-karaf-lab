@@ -1,0 +1,14 @@
+Bundle-Name: Lab OSGi - Cliente Bundle
+Bundle-SymbolicName: com.lab.osgi.cliente
+Bundle-Version: 1.0.0
+Bundle-Description: Consumidor dinamico de SaludoService. Demuestra bajo acoplamiento OSGi.
+Bundle-Activator: com.lab.osgi.cliente.ClienteActivator
+
+# Este bundle no exporta nada
+Export-Package:
+
+# Solo depende de la API y el framework
+# NUNCA importa com.lab.osgi.saludos (la implementacion concreta)
+Import-Package: \
+    com.lab.osgi.api, \
+    org.osgi.framework;version="[1.8,2)"

@@ -1,0 +1,14 @@
+Bundle-Name: Lab OSGi - Saludos Bundle
+Bundle-SymbolicName: com.lab.osgi.saludos
+Bundle-Version: 1.0.0
+Bundle-Description: Implementacion del servicio de saludos. Registra SaludoService en el Service Registry.
+Bundle-Activator: com.lab.osgi.saludos.SaludoActivator
+
+# No exportamos paquetes: la implementacion es privada
+# El cliente nunca ve SaludoServiceImpl, solo la interfaz del bundle-api
+Export-Package:
+
+# Importamos la API compartida y el framework OSGi
+Import-Package: \
+    com.lab.osgi.api, \
+    org.osgi.framework;version="[1.8,2)"

@@ -1,0 +1,10 @@
+Bundle-Name: Lab OSGi - API Bundle
+Bundle-SymbolicName: com.lab.osgi.api
+Bundle-Version: 1.0.0
+Bundle-Description: Contrato de interfaces compartidas entre bundles
+
+# Exportamos el paquete de API para que otros bundles lo puedan consumir
+Export-Package: com.lab.osgi.api
+
+# Este bundle no importa paquetes propios de otros bundles
+Import-Package: org.osgi.framework;version="[1.8,2)"
